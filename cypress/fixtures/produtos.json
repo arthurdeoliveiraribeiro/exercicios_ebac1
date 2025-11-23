@@ -1,0 +1,31 @@
+[
+    {
+        "nomeProduto": "Vulcan Weightlifting Tank",
+        "tamanho":"S",
+        "cor": "Black",
+        "quantidade": 1
+    },
+    {
+        "nomeProduto": "Taurus Elements Shell",
+        "tamanho":"M",
+        "cor": "Blue",
+        "quantidade": 1
+    },
+
+    {
+        "nomeProduto": "Zoltan Gym Tee",
+        "tamanho":"M",
+        "cor": "Blue",
+        "quantidade": 1
+    },
+    {
+        "nomeProduto": "Tiberius Gym Tank",
+        "tamanho":"M",
+        "cor": "Yellow",
+        "quantidade": 1
+    }
+
+]
+
+
+    
